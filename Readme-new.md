@@ -26,3 +26,7 @@ The project demonstrates practical usage of **AI-assisted problem-solving**, fro
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/adnan446/Book-finder.git
+
+
+2.**Hosted link**
+[book-finder-eight-kappa.vercel.app](https://book-finder-eight-kappa.vercel.app/)
